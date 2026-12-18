@@ -15,10 +15,10 @@ Project Overview & Methodology
 This repository models 36 months of UK B2B commercial performance (January 2024 – December 2026, N = 35 usable observations after 1-period lag engineering) using Python (pandas, statsmodels, matplotlib):
 
 1. Data Audit & Time-Series Engineering: Imputed missing marketing spend (2.8%) with the median to prevent skew distortion, parsed Month_Date to datetime64, and engineered Prev_Month_Revenue and Rolling_3M_Avg.
-2. 
-3. Multicollinearity & Diagnostic Refinement: Variance Inflation Factor (VIF) testing identified collinearity between Inbound_Leads (VIF = 4.32, p = 0.932) and Marketing_Spend_GBP (VIF = 4.25). Removing Inbound_Leads improved Adjusted R² from 0.673 to 0.684 and raised the F-statistic from 18.51 to 25.49 (p = 1.66 × 10⁻⁸).
-4. 
-5. OLS Assumption Validation: Passed serial autocorrelation checks (Durbin–Watson = 1.859) and residual normality checks (Jarque–Bera p = 0.482).
+   
+2. Multicollinearity & Diagnostic Refinement: Variance Inflation Factor (VIF) testing identified collinearity between Inbound_Leads (VIF = 4.32, p = 0.932) and Marketing_Spend_GBP (VIF = 4.25). Removing Inbound_Leads improved Adjusted R² from 0.673 to 0.684 and raised the F-statistic from 18.51 to 25.49 (p = 1.66 × 10⁻⁸).
+ 
+3. OLS Assumption Validation: Passed serial autocorrelation checks (Durbin–Watson = 1.859) and residual normality checks (Jarque–Bera p = 0.482).
 
 Repository Structure
 
